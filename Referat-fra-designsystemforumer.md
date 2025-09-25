@@ -10,7 +10,7 @@
 Hva er Rådgiverforum i forhold til designsystemforum?
 Fokus på brukeropplevelse og kvaliteten vi leverer på tvers av fag og løsninger. Det handler mer opplevelsen vi gir, enn systemet og byggeklossene i seg selv. 
 
-Ting vi tenker rådgiverforum kan brukes til
+Ting vi tenker rådgiverforum kan brukes til:
 - Kartlegging og diskusjon av gjenbrukbare mønstre
 - Deling av innsikt og effekt 
 - Sparringsgrupper
@@ -20,6 +20,9 @@ Mål:
 - Bruker i sentrum
 - Gjenbruk og helhet
 - Styrke samarbeid på tvers av siloer
+
+For at møtene skal gi mest mulig verdi, er det fint å forbrede seg med relevante skisser eller kode til neste møte.
+Neste gang ser vi på kvittering og hvordan vi kan løse det på en felles måte.
 
 ### Tema
 
