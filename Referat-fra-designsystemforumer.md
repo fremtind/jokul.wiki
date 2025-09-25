@@ -1,3 +1,35 @@
+## Referat fra 23. september 2025
+
+### Agenda Rådgiverforum
+
+- Hvordan skal denne møteserien være?
+- Tema: Hvordan sikre god handover mellom design og utvikling på ting som ikke er rent visuelle
+
+### Møteserien
+
+Hva er Rådgiverforum i forhold til designsystemforum?
+Fokus på brukeropplevelse og kvaliteten vi leverer på tvers av fag og løsninger. Det handler mer opplevelsen vi gir, enn systemet og byggeklossene i seg selv. 
+
+Ting vi tenker rådgiverforum kan brukes til
+- Kartlegging og diskusjon av gjenbrukbare mønstre
+- Deling av innsikt og effekt 
+- Sparringsgrupper
+
+Mål:
+- Tverrfaglig forståelse: hvordan det ser ut, og hvordan det fungerer
+- Bruker i sentrum
+- Gjenbruk og helhet
+- Styrke samarbeid på tvers av siloer
+
+### Tema
+
+Ole Jørgen viser og forklarer tilgjengelighetsprinsipper man må være obs på, eksemplifisert med ny oversiktside for reiseforsikring. Med prinsipp om oversikt før innhold, er det viktig at vi også navngir ting som ikke kan ses visuelt, slik at alle får den samme gode opplevelsen vi etterstreber. 
+
+
+***
+
+
+
 ## Referat fra 2. september 2025
 
 ### Agenda
